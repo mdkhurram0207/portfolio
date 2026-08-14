@@ -19,7 +19,7 @@ const Contact = () => {
                     </p>
 
                     <h2 className="text-5xl md:text-8xl font-bold text-white mb-10 tracking-tighter">
-                        Let's Talk <br /> Infrastructure.
+                        Let's Talk <br /> AI Quality.
                     </h2>
 
                     <div className="flex flex-col md:flex-row justify-center items-center gap-6">

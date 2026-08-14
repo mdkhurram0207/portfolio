@@ -52,13 +52,43 @@ const Work = () => {
                     className="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-4"
                 >
                     <div className="text-center md:text-left">
-                        <h2 className="text-3xl md:text-5xl font-bold mb-4 text-white tracking-tight">Deployments</h2>
-                        <p className="text-secondary text-lg max-w-md">Selected projects and infrastructure setups.</p>
+                        <h2 className="text-3xl md:text-5xl font-bold mb-4 text-white tracking-tight">Projects</h2>
+                        <p className="text-secondary text-lg max-w-md">Selected AI evaluation, annotation, and development projects.</p>
                     </div>
                     <div className="hidden md:block h-[1px] flex-1 bg-gradient-to-r from-accent/50 to-transparent ml-12 mb-4"></div>
                 </motion.div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <ProjectCard
+                        title="Hindi AI Safety Evaluation"
+                        desc="Evaluated AI-generated Hindi responses for safety, factual correctness, grammar, cultural appropriateness, and policy compliance."
+                        tech={["Hindi Evaluation", "AI Safety", "Policy Compliance"]}
+                    />
+                    <ProjectCard
+                        title="LLM Response Evaluation"
+                        desc="Performed RLHF evaluation, prompt assessment, preference ranking, reasoning evaluation, and instruction-following analysis."
+                        tech={["RLHF", "Prompt Evaluation", "Preference Ranking"]}
+                    />
+                    <ProjectCard
+                        title="Multimodal Annotation"
+                        desc="Annotated and validated image, video, text, and audio datasets for AI model training while ensuring consistency and quality."
+                        tech={["Image", "Video", "Audio", "Text Annotation"]}
+                    />
+                    <ProjectCard
+                        title="LLM Reasoning & Safety Evaluation Framework"
+                        desc="Designed a multi-turn LLM evaluation framework covering factual grounding, reasoning quality, jailbreak resistance, refusal calibration, RLHF preference ranking, and release-readiness reporting."
+                        tech={["RLHF", "Red Teaming", "LLM-as-Judge", "Agreement Metrics"]}
+                    />
+                    <ProjectCard
+                        title="Autonomous Driving Perception Dataset"
+                        desc="Designed a 3D multi-sensor annotation and evaluation workflow for camera and LiDAR data, including active-learning triage, temporal consistency checks, edge-case mining, and stratified quality assurance."
+                        tech={["CVAT", "LiDAR", "Active Learning", "3D Annotation"]}
+                    />
+                    <ProjectCard
+                        title="Medical Imaging AI Evaluation"
+                        desc="Designed an expert-in-the-loop evaluation workflow for diagnostic imaging models with radiologist adjudication, multi-site validation, calibration analysis, and subgroup bias audits."
+                        tech={["Medical Imaging", "Bias Audit", "Model Calibration", "Quality Assurance"]}
+                    />
                     <ProjectCard
                         title="Docker Backend API"
                         desc="Architected a scalable Node.js REST API with MongoDB. Fully containerized using Docker and Docker Compose for consistent dev/prod environments, featuring multi-stage builds for optimized image sizes."

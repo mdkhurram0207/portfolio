@@ -7,7 +7,7 @@ const Sidebar = () => {
             <div className="mb-12">
                 <div className="w-12 h-12 bg-white rounded-full mb-4"></div>
                 <h1 className="text-xl font-bold text-white">Mohammad Khurram</h1>
-                <p className="text-sm text-gray-500 mt-1">AI Systems & DevOps</p>
+                <p className="text-sm text-gray-500 mt-1">AI Quality Evaluation Specialist</p>
             </div>
 
             <nav className="flex-1 space-y-4">
@@ -24,7 +24,7 @@ const Sidebar = () => {
                 <a href="https://github.com/mdkhurram0207" className="flex items-center gap-3 text-gray-500 hover:text-white transition-colors text-sm">
                     <Github size={16} /> GitHub
                 </a>
-                <a href="https://linkedin.com" className="flex items-center gap-3 text-gray-500 hover:text-white transition-colors text-sm">
+                <a href="https://www.linkedin.com/in/mohammad-khurram-721734227/" className="flex items-center gap-3 text-gray-500 hover:text-white transition-colors text-sm">
                     <Linkedin size={16} /> LinkedIn
                 </a>
             </div>

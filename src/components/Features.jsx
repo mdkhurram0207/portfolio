@@ -6,18 +6,18 @@ const Features = () => {
     const features = [
         {
             icon: <Brain className="text-accent" size={24} />,
-            title: "AI Model Evaluation",
-            desc: "Rigorous testing of LLM outputs for hallucinations, bias, and reasoning failures using automated rubrics."
+            title: "AI Quality Evaluation",
+            desc: "Evaluating large language model outputs for factual accuracy, reasoning, instruction following, and response quality."
         },
         {
             icon: <Server className="text-accent" size={24} />,
-            title: "Production Infrastructure",
-            desc: "Orchestrating high-availability clusters on AWS/Azure. Ensuring 99.9% uptime for critical applications."
+            title: "Safety & Localization",
+            desc: "Supporting AI safety, Hindi language evaluation, cultural appropriateness, and multilingual localization quality."
         },
         {
             icon: <Workflow className="text-accent" size={24} />,
-            title: "CI/CD Automation",
-            desc: "Building self-healing deployment pipelines that reduce manual intervention and accelerate release cycles."
+            title: "Annotation Quality",
+            desc: "Validating multimodal datasets and annotation quality across image, video, audio, and text data."
         }
     ];
 
@@ -30,9 +30,9 @@ const Features = () => {
                     viewport={{ once: true }}
                     className="mb-16 text-center"
                 >
-                    <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white tracking-tight">Core Competencies</h2>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white tracking-tight">About</h2>
                     <p className="text-secondary max-w-2xl mx-auto text-lg">
-                        Focused on the intersection of huge-scale infrastructure and stochastic AI behaviors.
+                        AI Quality Evaluation Specialist with 2+ years of experience evaluating large language models, AI-generated content, multilingual datasets, and safety-focused AI systems. Experienced in RLHF, prompt evaluation, preference ranking, instruction following, AI safety, and multimodal annotation.
                     </p>
                 </motion.div>
 

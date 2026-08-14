@@ -40,30 +40,40 @@ const Skills = () => {
                 >
                     <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white tracking-tight">Technical Arsenal</h2>
                     <p className="text-secondary max-w-2xl text-lg">
-                        The tools and technologies I leverage to build scalable, resilient infrastructure.
+                        AI evaluation, safety, annotation, and quality assurance capabilities for reliable model development.
                     </p>
                 </motion.div>
 
                 <div className="space-y-2">
                     <SkillRow
+                        category="AI Evaluation & Safety"
+                        skills={["AI Quality Evaluation", "RLHF", "Prompt Evaluation", "Preference Ranking", "Instruction Following", "Generative AI Evaluation", "LLM Evaluation", "AI Safety", "Hindi Evaluation", "Localization"]}
+                        delay={0.1}
+                    />
+                    <SkillRow
+                        category="Annotation & Quality"
+                        skills={["Image Annotation", "Video Annotation", "Audio Annotation", "Text Annotation", "Dataset Validation", "Quality Assurance", "Guideline Compliance", "Prompt Engineering"]}
+                        delay={0.2}
+                    />
+                    <SkillRow
+                        category="Platforms"
+                        skills={["Mercor", "Mindrift", "Toloka", "RWS", "Label Studio (Basic)", "CVAT (Basic)"]}
+                        delay={0.3}
+                    />
+                    <SkillRow
                         category="Cloud Infrastructure"
                         skills={["AWS EC2", "AWS IAM", "AWS S3", "VPC", "Kubernetes", "Terraform", "Linux (RHEL/Ubuntu)", "Networking"]}
-                        delay={0.1}
+                        delay={0.4}
                     />
                     <SkillRow
                         category="DevOps & CI/CD"
                         skills={["Docker", "Jenkins", "GitHub Actions", "Git", "Nginx", "Bash Scripting", "PowerShell", "Ansible"]}
-                        delay={0.2}
-                    />
-                    <SkillRow
-                        category="AI & ML Systems"
-                        skills={["LLM Evaluation", "RLHF", "Red Teaming", "Prompt Engineering", "Data Annotation", "Model Fine-tuning"]}
-                        delay={0.3}
+                        delay={0.5}
                     />
                     <SkillRow
                         category="Full Stack Development"
                         skills={["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "REST APIs", "Three.js", "Framer Motion"]}
-                        delay={0.4}
+                        delay={0.6}
                     />
                 </div>
             </div>

@@ -45,47 +45,38 @@ const Experience = () => {
 
                 <div className="pl-2">
                     <ExperienceItem
-                        version="v4.0.0"
-                        date="Dec 2025 - Present"
-                        company="Mindrift"
-                        role="AI Data Annotator"
+                        version="2024 - Present"
+                        date="2024 - Present"
+                        company="Mindrift | Toloka"
+                        role="AI Quality Evaluation Specialist"
                         isLatest={true}
                         items={[
-                            "Annotated high-complexity video and text datasets for multi-modal model training.",
-                            "Ensured 99% data accuracy by adhering to strict quality guidelines and peer review processes."
+                            "Evaluate AI-generated responses for factual accuracy, reasoning, and instruction following.",
+                            "Perform RLHF evaluation and preference ranking across multilingual AI outputs.",
+                            "Validate datasets, identify annotation inconsistencies, and improve model quality through structured feedback.",
+                            "Maintain high evaluation accuracy and productivity while following detailed quality guidelines."
                         ]}
                     />
                     <ExperienceItem
-                        version="v3.2.0"
-                        date="July 2025 - Dec 2025"
-                        company="Spotric System"
-                        role="System & DevOps intern"
-                        items={[
-                            "Administered AWS EC2 instances, managing security groups, IAM roles, and scaling policies.",
-                            "Diagnosed and resolved critical network issues, reducing downtime by 20% through proactive monitoring.",
-                            "Automated repetitive infrastructure tasks using Bash and PowerShell scripts."
-                        ]}
-                    />
-                    <ExperienceItem
-                        version="v3.1.0"
-                        date="July 2025 - Nov 2025"
+                        version="2026"
+                        date="2026"
                         company="Mercor"
-                        role="AI Prompt Engineer"
+                        role="Hindi AI Safety Evaluator"
                         items={[
-                            "Designed and automated complex evaluation workflows to benchmark model performance.",
-                            "Conducted aggressive Red Teaming operations to expose security vulnerabilities and bias.",
-                            "Optimized prompt engineering strategies to enhance model logical reasoning capabilities."
+                            "Evaluate Hindi AI responses for safety, policy compliance, grammar, and linguistic quality.",
+                            "Verify factual correctness and cultural appropriateness across Hindi-language model outputs.",
+                            "Identify biased or unsafe outputs to improve Hindi language quality for LLMs."
                         ]}
                     />
                     <ExperienceItem
-                        version="v2.0.0"
-                        date="Nov 2024 - May 2025"
-                        company="Outlier AI"
-                        role="QA Analyst"
+                        version="Multimodal"
+                        date="AI Data Projects"
+                        company="Mercor | Mindrift | RWS"
+                        role="AI Annotation Specialist"
                         items={[
-                            "Evaluated over 800+ AI model responses for accuracy, reasoning, and factual correctness.",
-                            "Developed comprehensive evaluation rubrics to identify hallucinations and logic failures.",
-                            "Identified edge cases in model behavior, contributing to a 15% improvement in safety metrics."
+                            "Annotate image, video, audio, and text datasets for AI model training.",
+                            "Perform dataset validation, annotation review, and speech validation.",
+                            "Apply quality assurance practices to ensure consistent, guideline-compliant annotations."
                         ]}
                     />
                 </div>

@@ -31,11 +31,11 @@ function App() {
 
       <footer className="py-12 text-center text-sm text-secondary border-t border-white/5 relative z-10 bg-[#0a0a0f]">
         <div className="flex justify-center gap-6 mb-4 opacity-50">
-          <a href="#" className="hover:text-white transition-colors">GitHub</a>
-          <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
-          <a href="#" className="hover:text-white transition-colors">Twitter</a>
+          <a href="https://github.com/mdkhurram0207" className="hover:text-white transition-colors">GitHub</a>
+          <a href="https://www.linkedin.com/in/mohammad-khurram-721734227/" className="hover:text-white transition-colors">LinkedIn</a>
+          <a href="mailto:mdkhurram91@gmail.com" className="hover:text-white transition-colors">Email</a>
         </div>
-        <p>© {new Date().getFullYear()} Mohammad Khurram. Architecting Reliability.</p>
+        <p>© {new Date().getFullYear()} Mohammad Khurram. AI Quality Evaluation Specialist.</p>
       </footer>
     </div>
   );

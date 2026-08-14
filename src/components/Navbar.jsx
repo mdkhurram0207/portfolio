@@ -43,7 +43,7 @@ const Navbar = () => {
     const navLinks = [
         { name: 'Home', id: 'home' },
         { name: 'Skills', id: 'skills' },
-        { name: 'Work', id: 'work' },
+        { name: 'Projects', id: 'work' },
         { name: 'Experience', id: 'experience' },
         { name: 'Contact', id: 'contact' },
     ];
@@ -134,13 +134,13 @@ const Navbar = () => {
                                 </button>
                             ))}
                             <div className="flex gap-6 mt-4">
-                                <a href="https://github.com" className="p-4 bg-[#151922] rounded-full text-white">
+                                <a href="https://github.com/mdkhurram0207" className="p-4 bg-[#151922] rounded-full text-white">
                                     <Github size={24} />
                                 </a>
-                                <a href="https://linkedin.com" className="p-4 bg-[#151922] rounded-full text-white">
+                                <a href="https://www.linkedin.com/in/mohammad-khurram-721734227/" className="p-4 bg-[#151922] rounded-full text-white">
                                     <Linkedin size={24} />
                                 </a>
-                                <a href="mailto:email@example.com" className="p-4 bg-[#151922] rounded-full text-white">
+                                <a href="mailto:mdkhurram91@gmail.com" className="p-4 bg-[#151922] rounded-full text-white">
                                     <Mail size={24} />
                                 </a>
                             </div>
