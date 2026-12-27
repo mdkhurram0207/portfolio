@@ -25,8 +25,8 @@ function App() {
           <Features />
         </div>
         <Education />
-        <Work />
         <Experience />
+        <Work />
         <Skills />
         <Contact />
       </main>
