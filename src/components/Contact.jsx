@@ -15,11 +15,11 @@ const Contact = () => {
                 >
                     <p className="text-accent font-mono text-sm mb-6 tracking-wide">
                         <span className="inline-block w-2 h-2 rounded-full bg-accent mr-2 animate-pulse"></span>
-                        SYSTEM STATUS: AVAILABLE
+                        OPEN TO RESEARCH OPPORTUNITIES
                     </p>
 
                     <h2 className="text-5xl md:text-8xl font-bold text-white mb-10 tracking-tighter">
-                        Let's Talk <br /> AI Quality.
+                        Let's Talk <br /> Geology and AI.
                     </h2>
 
                     <div className="flex flex-col md:flex-row justify-center items-center gap-6">

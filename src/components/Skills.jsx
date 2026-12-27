@@ -40,11 +40,16 @@ const Skills = () => {
                 >
                     <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white tracking-tight">Technical Arsenal</h2>
                     <p className="text-secondary max-w-2xl text-lg">
-                        AI evaluation, safety, annotation, and quality assurance capabilities for reliable model development.
+                        Geology, remote sensing, AI evaluation and software skills.
                     </p>
                 </motion.div>
 
                 <div className="space-y-2">
+                    <SkillRow
+                        category="Geology & Remote Sensing"
+                        skills={["Structural Geology", "Mineralogy", "Petrology", "Stratigraphy", "Geomorphology", "Image Interpretation", "Lineament Mapping", "Drainage Mapping", "Python (Basic)"]}
+                        delay={0}
+                    />
                     <SkillRow
                         category="AI Evaluation & Safety"
                         skills={["AI Quality Evaluation", "RLHF", "Prompt Evaluation", "Preference Ranking", "Instruction Following", "Generative AI Evaluation", "LLM Evaluation", "AI Safety", "Hindi Evaluation", "Localization"]}
@@ -57,7 +62,7 @@ const Skills = () => {
                     />
                     <SkillRow
                         category="Platforms"
-                        skills={["Mercor", "Mindrift", "Toloka", "RWS", "Label Studio (Basic)", "CVAT (Basic)"]}
+                        skills={["Mercor", "Handshake AI", "Mindrift", "Toloka", "RWS", "Label Studio (Basic)", "CVAT (Basic)"]}
                         delay={0.3}
                     />
                     <SkillRow

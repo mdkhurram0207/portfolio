@@ -22,7 +22,7 @@ const Hero = () => {
                         <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
                         <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
                     </span>
-                    Available for New Opportunities
+                    Looking for a research master's, Fall 2027
                 </motion.div>
 
                 <motion.h1
@@ -31,8 +31,8 @@ const Hero = () => {
                     transition={{ duration: 0.6, delay: 0.1 }}
                     className="text-6xl md:text-8xl font-bold tracking-tight text-white mb-6 leading-[1.1]"
                 >
-                    AI Quality <br />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">Evaluation Specialist.</span>
+                    Geology, Remote <br />
+                    <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">Sensing and AI.</span>
                 </motion.h1>
 
                 <motion.p
@@ -41,7 +41,7 @@ const Hero = () => {
                     transition={{ duration: 0.6, delay: 0.2 }}
                     className="text-xl text-secondary max-w-2xl mx-auto mb-10 leading-relaxed"
                 >
-                    I'm <strong className="text-white">Mohammad Khurram</strong>, an AI Quality Evaluation Specialist. AI Safety Evaluator | RLHF Evaluator | Prompt Evaluation | Hindi AI Specialist | Data Annotation Expert. Experienced in evaluating large language models, AI-generated content, multilingual datasets, and safety-focused AI systems.
+                    I'm <strong className="text-white">Mohammad Khurram</strong>, a Computer Science graduate with a Diploma in Geology. I test AI models on geology and remote sensing problems, and I am mapping faults from elevation data.
                 </motion.p>
 
                 <motion.div
@@ -70,19 +70,19 @@ const Hero = () => {
                             <div className="w-3 h-3 rounded-full bg-red-500/20 border border-red-500/50"></div>
                             <div className="w-3 h-3 rounded-full bg-yellow-500/20 border border-yellow-500/50"></div>
                             <div className="w-3 h-3 rounded-full bg-green-500/20 border border-green-500/50"></div>
-                            <div className="ml-4 text-[10px] font-mono text-secondary">ai-evaluation@portfolio:~</div>
+                            <div className="ml-4 text-[10px] font-mono text-secondary">fault-mapping@portfolio:~</div>
                         </div>
                         <div className="p-6 font-mono text-xs text-left text-gray-400 space-y-2 h-[200px] overflow-hidden relative">
                             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0f]/90 z-10"></div>
-                            <p><span className="text-green-400">➜</span> <span className="text-blue-400">~</span> initializing evaluation workflow...</p>
-                            <p className="text-gray-500">Loading modules: rlhf, prompt-evaluation, multilingual-quality</p>
-                            <p><span className="text-green-400">✔</span> Safety review rubric ........... <span className="text-green-500">Ready</span></p>
-                            <p><span className="text-green-400">✔</span> Dataset validation ............. <span className="text-green-500">Synced</span></p>
-                            <p><span className="text-green-400">➜</span> <span className="text-blue-400">~</span> reviewing LLM response batch...</p>
-                            <p className="text-gray-500">Assessing factuality, reasoning, and instruction following...</p>
-                            <p className="pl-4 text-gray-600">|-- Preference Ranking: CALIBRATED</p>
-                            <p className="pl-4 text-gray-600">|-- Hindi Quality Review: ACTIVE</p>
-                            <p><span className="text-green-400">➜</span> <span className="text-blue-400">~</span> system status: <span className="text-accent animate-pulse">OPERATIONAL</span></p>
+                            <p><span className="text-green-400">➜</span> <span className="text-blue-400">~</span> fault and lineament mapping, Jacksboro Fault, USA</p>
+                            <p className="text-gray-500">Input: elevation data. Area: 954 km²</p>
+                            <p><span className="text-green-400">✔</span> Lineaments mapped .............. <span className="text-green-500">136</span></p>
+                            <p><span className="text-green-400">✔</span> Main northwest trend ........... <span className="text-green-500">150.5°</span></p>
+                            <p><span className="text-green-400">➜</span> <span className="text-blue-400">~</span> comparing with the published fault direction...</p>
+                            <p className="text-gray-500">Published direction: N30°W, or 150°</p>
+                            <p className="pl-4 text-gray-600">|-- Random terrain models tested: 199</p>
+                            <p className="pl-4 text-gray-600">|-- p = 0.03 and 0.015</p>
+                            <p><span className="text-green-400">➜</span> <span className="text-blue-400">~</span> project status: <span className="text-accent animate-pulse">IN PROGRESS</span></p>
                         </div>
                     </div>
                 </motion.div>

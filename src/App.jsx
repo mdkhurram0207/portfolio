@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Features from './components/Features';
+import Education from './components/Education';
 import Experience from './components/Experience';
 import Work from './components/Work';
 import Skills from './components/Skills';
@@ -23,8 +24,9 @@ function App() {
         <div id="features">
           <Features />
         </div>
-        <Experience />
+        <Education />
         <Work />
+        <Experience />
         <Skills />
         <Contact />
       </main>
@@ -35,7 +37,7 @@ function App() {
           <a href="https://www.linkedin.com/in/mohammad-khurram-721734227/" className="hover:text-white transition-colors">LinkedIn</a>
           <a href="mailto:mdkhurram91@gmail.com" className="hover:text-white transition-colors">Email</a>
         </div>
-        <p>© {new Date().getFullYear()} Mohammad Khurram. AI Quality Evaluation Specialist.</p>
+        <p>© {new Date().getFullYear()} Mohammad Khurram. Computer Science, Geology and AI.</p>
       </footer>
     </div>
   );

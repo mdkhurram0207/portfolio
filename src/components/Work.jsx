@@ -53,12 +53,17 @@ const Work = () => {
                 >
                     <div className="text-center md:text-left">
                         <h2 className="text-3xl md:text-5xl font-bold mb-4 text-white tracking-tight">Projects</h2>
-                        <p className="text-secondary text-lg max-w-md">Selected AI evaluation, annotation, and development projects.</p>
+                        <p className="text-secondary text-lg max-w-md">Selected geology, AI evaluation and development projects.</p>
                     </div>
                     <div className="hidden md:block h-[1px] flex-1 bg-gradient-to-r from-accent/50 to-transparent ml-12 mb-4"></div>
                 </motion.div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <ProjectCard
+                        title="Fault and Lineament Mapping, Jacksboro Fault"
+                        desc="In progress. Mapped 136 lineaments and the drainage network over 954 km² from elevation data with a Python workflow. The main northwest trend (150.5°) agrees with the published fault direction (N30°W, or 150°)."
+                        tech={["Python", "Elevation Data", "Structural Geology"]}
+                    />
                     <ProjectCard
                         title="Hindi AI Safety Evaluation"
                         desc="Evaluated AI-generated Hindi responses for safety, factual correctness, grammar, cultural appropriateness, and policy compliance."
@@ -93,27 +98,27 @@ const Work = () => {
                         title="Docker Backend API"
                         desc="Architected a scalable Node.js REST API with MongoDB. Fully containerized using Docker and Docker Compose for consistent dev/prod environments, featuring multi-stage builds for optimized image sizes."
                         tech={["Docker", "Node.js", "MongoDB", "Express"]}
-                        repo="https://github.com/mdkhurram0207"
+                        repo="https://github.com/mdkhurram0207/node-docker-learn"
                     />
                     <ProjectCard
                         title="MEAN DevOps Deployment"
                         desc="Implemented a complete CI/CD pipeline for a MEAN stack application. configured AWS EC2 instances, Nginx reverse proxying, and automated deployment scripts using GitHub Actions."
                         tech={["AWS EC2", "CI/CD", "Nginx", "GitHub"]}
-                        repo="https://github.com/mdkhurram0207"
+                        repo="https://github.com/mdkhurram0207/discover-dollar-mean-devops-task"
                     />
                     <ProjectCard
                         title="Nexus3D.in"
                         desc="A high-performance 3D portfolio website featuring interactive Three.js elements, R3F optimizations, and smooth Framer Motion animations to showcase creative engineering capabilities."
                         tech={["React", "Three.js", "R3F", "Tailwind"]}
                         live="https://nexus3d.in"
-                        repo="https://github.com/mdkhurram0207"
+                        repo="https://github.com/mdkhurram0207/nexus3d.in"
                     />
                     <ProjectCard
                         title="Malik Agro Food"
                         desc="Developed a production-grade e-commerce interface for an agricultural business. Deployed on Vercel with optimized asset delivery and responsive UI design."
                         tech={["React", "Vercel", "UX/UI", "Web Vitals"]}
                         live="https://malikagrofood.com"
-                        repo="https://github.com/mdkhurram0207"
+                        repo="https://github.com/mdkhurram0207/MalikAgroFood"
                     />
                     <ProjectCard
                         title="Enterprise Monitoring Lab"

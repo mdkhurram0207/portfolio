@@ -58,6 +58,37 @@ const Experience = () => {
                         ]}
                     />
                     <ExperienceItem
+                        version="2025 - 2026"
+                        date="May 2025 to August 2026"
+                        company="Mercor"
+                        role="Geology AI Red-Teaming Specialist"
+                        items={[
+                            "Designed multi-step problems in mineralogy, petrology, geomorphology, stratigraphy and structural geology to expose reasoning failures in AI models.",
+                            "Checked the models' geological interpretations, terms and assumptions against credible references.",
+                            "Developed scoring criteria and structured feedback on scientific accuracy and logical consistency."
+                        ]}
+                    />
+                    <ExperienceItem
+                        version="2026"
+                        date="January 2026 to August 2026"
+                        company="RWS"
+                        role="AI Data Quality and Annotation Specialist"
+                        items={[
+                            "Evaluated labels on scientific images, diagrams and text, including geology material.",
+                            "Used geological knowledge to identify recurring model errors, edge cases and unclear labelling rules."
+                        ]}
+                    />
+                    <ExperienceItem
+                        version="Contract"
+                        date="Remote"
+                        company="Handshake AI Fellowship"
+                        role="AI Trainer, Geology and Remote Sensing Expert"
+                        items={[
+                            "Designed image-based questions in geology and remote sensing to expose errors in AI models.",
+                            "Noted where models misread the image or reasoned wrongly, and wrote step-by-step correct answers."
+                        ]}
+                    />
+                    <ExperienceItem
                         version="2026"
                         date="2026"
                         company="Mercor"

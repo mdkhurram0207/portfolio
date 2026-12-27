@@ -1,18 +1,18 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Brain, Server, Workflow } from 'lucide-react';
+import { Brain, Mountain, Workflow } from 'lucide-react';
 
 const Features = () => {
     const features = [
         {
-            icon: <Brain className="text-accent" size={24} />,
-            title: "AI Quality Evaluation",
-            desc: "Evaluating large language model outputs for factual accuracy, reasoning, instruction following, and response quality."
+            icon: <Mountain className="text-accent" size={24} />,
+            title: "Geology & Remote Sensing",
+            desc: "Mapping faults, lineaments and drainage from elevation data, with a background in structural geology, petrology and geomorphology."
         },
         {
-            icon: <Server className="text-accent" size={24} />,
-            title: "Safety & Localization",
-            desc: "Supporting AI safety, Hindi language evaluation, cultural appropriateness, and multilingual localization quality."
+            icon: <Brain className="text-accent" size={24} />,
+            title: "AI Evaluation",
+            desc: "Testing how AI models reason about geology and images, checking their answers and writing scoring criteria. Also Hindi language and safety evaluation."
         },
         {
             icon: <Workflow className="text-accent" size={24} />,
@@ -32,7 +32,7 @@ const Features = () => {
                 >
                     <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white tracking-tight">About</h2>
                     <p className="text-secondary max-w-2xl mx-auto text-lg">
-                        AI Quality Evaluation Specialist with 2+ years of experience evaluating large language models, AI-generated content, multilingual datasets, and safety-focused AI systems. Experienced in RLHF, prompt evaluation, preference ranking, instruction following, AI safety, and multimodal annotation.
+                        Computer Science Engineering graduate with a Diploma in Geology. I have 2+ years of AI evaluation work, including over a year on geology, remote sensing and image-based Earth science problems.
                     </p>
                 </motion.div>
 
